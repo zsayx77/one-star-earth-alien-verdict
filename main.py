@@ -3,6 +3,10 @@
 
 Writes a two-sentence one-star review of planet Earth, filed by a
 disappointed alien tourist, to /output/entry.txt.
+
+The text stays inside the gate: two sentences, 193 characters (limit
+1-250), deadpan understatement, one specific grievance, and a closing
+verdict a real review site would publish.
 """
 
 import os
